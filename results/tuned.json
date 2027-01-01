@@ -1,0 +1,270 @@
+[
+ {
+  "variant": "known",
+  "engine": "emu",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 6293.65,
+  "edges": 592,
+  "first_hit": {
+   "CVE-2026-54410": 0.2,
+   "other fc=0x15: cursor past msg.buf": 7.3,
+   "CVE-2026-71254": 47.8
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "emu",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 5743.37,
+  "edges": 593,
+  "first_hit": {
+   "CVE-2026-54410": 0.3,
+   "other fc=0x15: cursor past msg.buf": 8.2,
+   "CVE-2026-71254": 41.0
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "emu",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 5656.27,
+  "edges": 590,
+  "first_hit": {
+   "CVE-2026-54410": 0.2,
+   "other fc=0x15: cursor past msg.buf": 0.6,
+   "CVE-2026-71254": 122.8
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "emu-crashonly",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 8541.31,
+  "edges": 592,
+  "first_hit": {}
+ },
+ {
+  "variant": "known",
+  "engine": "emu-crashonly",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 8186.83,
+  "edges": 595,
+  "first_hit": {
+   "CVE-2026-71254": 113.9
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "emu-crashonly",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 8283.73,
+  "edges": 597,
+  "first_hit": {
+   "CVE-2026-71254": 106.9
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "host-asan",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 165086.83166666667,
+  "edges": 399,
+  "first_hit": {
+   "CVE-2026-71254": 198.1
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "host-asan",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 156766.52833333332,
+  "edges": 399,
+  "first_hit": {
+   "CVE-2026-54410": 6.7,
+   "CVE-2026-71254": 70.5
+  }
+ },
+ {
+  "variant": "known",
+  "engine": "host-asan",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 161974.76166666666,
+  "edges": 399,
+  "first_hit": {
+   "other fc=0x15: cursor past msg.buf": 27.7,
+   "CVE-2026-54410": 39.8,
+   "CVE-2026-71254": 282.1
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 6442.01,
+  "edges": 685,
+  "first_hit": {
+   "planted-1-register-off-by-one": 19.5,
+   "planted-2-magic-command": 308.6
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 5449.85,
+  "edges": 695,
+  "first_hit": {
+   "planted-1-register-off-by-one": 20.4,
+   "planted-3-unlock-table": 97.8,
+   "planted-2-magic-command": 365.9
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 5976.15,
+  "edges": 684,
+  "first_hit": {
+   "planted-1-register-off-by-one": 15.2,
+   "planted-2-magic-command": 526.5
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 6298.49,
+  "edges": 694,
+  "first_hit": {
+   "planted-3-unlock-table": 147.9,
+   "planted-2-magic-command": 370.4
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 6962.42,
+  "edges": 685,
+  "first_hit": {
+   "planted-2-magic-command": 216.6
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 6790.27,
+  "edges": 684,
+  "first_hit": {}
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 124858.71833333334,
+  "edges": 438,
+  "first_hit": {
+   "planted-1-register-off-by-one": 1.2,
+   "planted-2-magic-command": 14.0,
+   "planted-3-unlock-table": 176.8
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 145703.81333333332,
+  "edges": 438,
+  "first_hit": {
+   "planted-1-register-off-by-one": 1.9,
+   "planted-2-magic-command": 5.7,
+   "planted-3-unlock-table": 113.2
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 119920.18666666666,
+  "edges": 438,
+  "first_hit": {
+   "planted-1-register-off-by-one": 0.8,
+   "planted-2-magic-command": 3.2,
+   "planted-3-unlock-table": 152.2
+  }
+ },
+ {
+  "variant": "current",
+  "engine": "emu",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 6347.98,
+  "edges": 672,
+  "first_hit": {}
+ },
+ {
+  "variant": "current",
+  "engine": "emu",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 6740.59,
+  "edges": 672,
+  "first_hit": {}
+ },
+ {
+  "variant": "current",
+  "engine": "emu",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 6419.77,
+  "edges": 673,
+  "first_hit": {}
+ },
+ {
+  "variant": "current",
+  "engine": "host-asan",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 180555.81666666668,
+  "edges": 432,
+  "first_hit": {}
+ },
+ {
+  "variant": "current",
+  "engine": "host-asan",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 186382.63666666666,
+  "edges": 432,
+  "first_hit": {}
+ },
+ {
+  "variant": "current",
+  "engine": "host-asan",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 174992.165,
+  "edges": 431,
+  "first_hit": {}
+ }
+]

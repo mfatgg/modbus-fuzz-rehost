@@ -1,0 +1,106 @@
+[
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 4568.09,
+  "edges": 684,
+  "first_hit": {
+   "planted-1-register-off-by-one": 44.9
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 4877.34,
+  "edges": 684,
+  "first_hit": {
+   "planted-1-register-off-by-one": 22.3
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 4527.63,
+  "edges": 682,
+  "first_hit": {
+   "planted-1-register-off-by-one": 14.2
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 5618.99,
+  "edges": 685,
+  "first_hit": {}
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 6374.76,
+  "edges": 685,
+  "first_hit": {
+   "planted-2-magic-command": 227.4
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "emu-crashonly",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 6386.33,
+  "edges": 694,
+  "first_hit": {
+   "planted-2-magic-command": 228.7,
+   "planted-3-unlock-table": 413.6
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 1,
+  "seconds": 600,
+  "execs_per_sec": 109869.63166666667,
+  "edges": 434,
+  "first_hit": {
+   "planted-1-register-off-by-one": 0.7,
+   "planted-3-unlock-table": 4.6,
+   "planted-2-magic-command": 18.2
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 2,
+  "seconds": 600,
+  "execs_per_sec": 119501.965,
+  "edges": 433,
+  "first_hit": {
+   "planted-1-register-off-by-one": 0.8,
+   "planted-2-magic-command": 23.1,
+   "planted-3-unlock-table": 80.8
+  }
+ },
+ {
+  "variant": "planted",
+  "engine": "host-asan",
+  "trial": 3,
+  "seconds": 600,
+  "execs_per_sec": 224562.47833333333,
+  "edges": 434,
+  "first_hit": {
+   "planted-1-register-off-by-one": 2.2,
+   "planted-3-unlock-table": 7.8,
+   "planted-2-magic-command": 9.1
+  }
+ }
+]
